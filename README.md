@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Flutter Developer</b> · Karachi, Pakistan<br/>
-  I build and ship cross-platform apps from a single Dart codebase — 2+ years, multiple apps live on Google Play and the App Store.
+  I build and ship cross-platform apps from a single Dart codebase — 3+ years, multiple apps live on Google Play and the App Store.
 </p>
 
 <p align="center">
